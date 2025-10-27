@@ -1,0 +1,337 @@
+body{
+    background-color:rgb(110, 29, 157);
+    animation: colorChange 5s linear infinite;
+    display: flex;
+   gap: 10px;
+    justify-content: center;
+}
+
+/* Keyframes: change background through colors */
+@keyframes colorChange {
+  0%   { background: rgb(190, 92, 230) }
+  25%  { background:rgb(188, 60, 184) }
+  100%  { background: rgb(196, 72, 227) }
+}
+.navbar{
+  justify-content: center;
+  text-align: center;
+  text-align: center;
+ font-family: 'Gill Sans', 'Gill Sans MT', Calibri, ;
+ color: yellow;
+ height: 100px;
+ width: 100%;
+ /* padding-top: 50px;
+ padding-left: 70%; */
+}
+
+
+.contenar{
+
+    animation: Down 2s ease;
+    display: flex;
+    gap: 10px;
+    height: 400px;
+    width: 100%;
+    
+    margin-top: 10%;
+}
+
+
+@keyframes Down {
+    /* 0%, 100% {
+        transform: translateY(0);
+    } */
+    50% {
+        transform: translateY(-10px); 
+    }
+}
+.form{
+    background-color: rgb(206, 78, 241);
+    color: aliceblue;
+    
+    /* margin-left: 400px;
+    margin-right:400PX ; */
+    text-align: center;
+    border-radius: 10px;
+    height: 300px;
+    width: 200px;
+    padding-top: 10px;
+    margin-top: 100px; 
+
+  } 
+
+
+.form:hover{
+
+    animation-name: pulse;
+      animation-duration: 3s;
+      animation-iteration-count: one;
+    }
+
+
+    @keyframes pulse {
+      0% { box-shadow:0 0 0 0 3px rgb(157, 71, 133); }
+    }
+    
+    .heading2{
+            font-size: 16px;
+            color:white;
+            margin-bottom: 20px;
+            font-style: italic;
+            /* Animation separated */
+            animation-name: roll;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+          }
+          @keyframes roll {
+            0%   { opacity: 2; }
+            100% { opacity: 0.5; }
+          }
+
+    .pic img {
+        height: 100px;
+        width: 100px;
+        border-radius: 100px;
+        border: 5px solid aqua;
+        animation: upDown 2s ease infinite;
+    }
+    
+    
+    @keyframes upDown {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(-10px); 
+        }
+    }
+    
+    .foot {
+      align-items: center;
+      border-radius: 20px;
+      color: antiquewhite;
+      background-color:rgb(231, 77, 128);
+      width: 100px;
+      height: 40px;
+      margin-left: 50px;
+      display: flex;
+      justify-content: center;
+      transition-property: background;
+    transition-duration: 0.5s;
+    transition-timing-function: ease;
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    /* Animation separated */
+    animation-name: pulse;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+  }
+
+  .foot:hover {
+    background: yellow;
+    transform: scale(1.1);
+    color: rgb(110, 29, 157);
+  }
+
+  @keyframes pulse {
+    0% { box-shadow:0 0 0 0 rgb(218, 122, 154); }
+    100% { box-shadow:0 0 0 10px rgb(226, 150, 175) ; }
+  }
+
+
+    .form2{
+        background-color: rgb(206, 78, 241);
+        color: aliceblue;
+        
+        /* margin-left: 400px;
+        margin-right:400PX ; */
+        margin-top: 100px;
+        text-align: center;
+        border-radius: 10px;
+        height: 300px;
+        width: 200px;
+        padding-top: 10px;
+    }
+    
+    .form2:hover{
+    
+        animation-name: pulse;
+          animation-duration: 3s;
+          animation-iteration-count: one;
+        }
+    
+    
+        @keyframes pulse {
+          0% { box-shadow:0 0 0 0 3px rgb(157, 71, 133); }
+        }
+        
+        .heading3{
+                font-size: 16px;
+                color:white;
+                margin-bottom: 20px;
+                font-style: italic;
+                /* Animation separated */
+                animation-name: roll;
+                animation-duration: 3s;
+                animation-iteration-count: infinite;
+                animation-direction: alternate;
+              }
+              @keyframes roll {
+                0%   { opacity: 2; }
+                100% { opacity: 0.5; }
+              }
+        .pic2 img {
+            height: 100px;
+            width: 100px;
+            border-radius: 100px;
+            border: 5px solid aqua;
+            animation: upDown 2s ease infinite;
+        }
+        
+        
+        @keyframes upDown {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px); 
+            }
+        }
+        
+    .foot2 {
+            align-items: center;
+            border-radius: 20px;
+            color: antiquewhite;
+            background-color:rgb(231, 77, 128);
+            width: 100px;
+            height: 40px;
+            margin-left: 50px;
+            display: flex;
+            justify-content: center;
+            font-weight: bold;
+            transition-property: background;
+          transition-duration: 0.5s;
+          transition-timing-function: ease;
+          transition-property: transform;
+          transition-duration: 0.3s;
+          transition-timing-function: ease;
+          /* Animation separated */
+          animation-name: pulse;
+          animation-duration: 2s;
+          animation-iteration-count: infinite;
+        }
+    
+        .foot2:hover {
+          background: yellow;
+          transform: scale(1.1);
+          color: rgb(110, 29, 157);
+        }
+    
+        @keyframes pulse {
+          0% { box-shadow:0 0 0 0 rgb(218, 122, 154); }
+          100% { box-shadow:0 0 0 10px rgb(226, 150, 175) ; }
+        }
+    
+        .form3{
+            background-color: rgb(206, 78, 241);
+            color: aliceblue;
+            
+            /* margin-left: 400px;
+            margin-right:400PX ; */
+            margin-top: 100px;
+            text-align: center;
+            border-radius: 10px;
+            height: 300px;
+            width: 200px;
+            padding-top: 10px;
+        }
+        
+        .form3:hover{
+        
+            animation-name: pulse;
+              animation-duration: 3s;
+              animation-iteration-count: one;
+            }
+        
+        
+            @keyframes pulse {
+              0% { box-shadow:0 0 0 0 3px rgb(157, 71, 133); }
+            }
+            
+            .heading4{
+                    font-size: 16px;
+                    color:white;
+                    margin-bottom: 20px;
+                    font-style: italic;
+                    /* Animation separated */
+                    animation-name: roll;
+                    animation-duration: 3s;
+                    animation-iteration-count: infinite;
+                    animation-direction: alternate;
+                  }
+                  @keyframes roll {
+                    0%   { opacity: 2; }
+                    100% { opacity: 0.5; }
+                  }
+        
+        
+        
+        
+        
+        @keyframes rotateText {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+            .pic3 img {
+                height: 100px;
+                width: 100px;
+                border-radius: 100px;
+                border: 5px solid aqua;
+                animation: upDown 2s ease infinite;
+            }
+            
+            
+            @keyframes upDown {
+                0%, 100% {
+                    transform: translateY(0);
+                }
+                50% {
+                    transform: translateY(-10px); 
+                }
+            }
+            
+        .foot3 {
+                align-items: center;
+                border-radius: 20px;
+                color: antiquewhite;
+                background-color:rgb(231, 77, 128);
+                width: 100px;
+                height: 40px;
+                margin-left: 50px;
+                display: flex;
+                justify-content: center;
+                font-weight: bold;
+                transition-property: background;
+              transition-duration: 0.5s;
+              transition-timing-function: ease;
+              transition-property: transform;
+              transition-duration: 0.3s;
+              transition-timing-function: ease;
+              /* Animation separated */
+              animation-name: pulse;
+              animation-duration: 2s;
+              animation-iteration-count: infinite;
+            }
+        
+            .foot3:hover {
+              background: yellow;
+              transform: scale(1.1);
+              color: rgb(110, 29, 157);
+            }
+        
+            @keyframes pulse {
+              0% { box-shadow:0 0 0 0 rgb(218, 122, 154); }
+              100% { box-shadow:0 0 0 10px rgb(226, 150, 175) ; }
+            }
